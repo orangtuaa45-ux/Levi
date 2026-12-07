@@ -1,0 +1,15 @@
+{
+  "type": "preload-native",
+  "name": "CasaBuilder",
+  "version": "1.0.0",
+  "description": "Blueprint auto-builder with ghost outline preview for MCBE 1.26.x",
+  "author": "Larpbase",
+  "entry": "libcasabuilder.so",
+  "minLeviVersion": "1.7.0",
+  "targetMcVersion": "1.26.66",
+  "permissions": [
+    "READ_EXTERNAL_STORAGE",
+    "WRITE_EXTERNAL_STORAGE"
+  ],
+  "dependencies": []
+}
